@@ -1,5 +1,7 @@
 # PSUA 汉化工程技术资料/哔哩哔哩：metalmouse
 
+**简体中文** | [English](README.en.md)
+
 ![PS2《梦幻之星宇宙：伊尔米纳斯的野心》汉化版启动标题画面](assets/psua-title-screen.png)
 
 *汉化版启动标题画面截图。画面保留游戏原始标志与 SEGA 版权标记。*
