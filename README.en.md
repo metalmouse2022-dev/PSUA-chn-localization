@@ -2,6 +2,8 @@
 
 [简体中文](README.md) | **English**
 
+[![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](LICENSE)
+
 ![PS2 Phantasy Star Universe: Ambition of the Illuminus localized title screen](assets/psua-title-screen.png)
 
 *Screenshot of the localized startup title screen. Original game logo and SEGA copyright notices are preserved.*
@@ -40,3 +42,8 @@ Standalone Python scripts live under `scripts/`, with per-script dependencies do
 | `work/`, `outputs/`, `backup/`, `emulator/`, `fonts/`, `tools/` | Local working data, outputs, saves, emulator, fonts, and third-party tools (not published) |
 | `LICENSES/` | License texts for applicable third-party reference files |
 | `requirements-optional.txt` | Observed optional Python dependency versions |
+
+## License
+
+- Original tooling source code and technical documentation in this repository are licensed under [MITNC-1.1 (MIT + No Capture License)](LICENSE) (from [the-shop/mitnc](https://github.com/the-shop/mitnc)).
+- Third-party license texts under `LICENSES/`, referenced upstream projects, and original game copyrights remain under their respective licenses and are not relicensed by this repository.

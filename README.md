@@ -2,6 +2,8 @@
 
 **简体中文** | [English](README.en.md)
 
+[![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](LICENSE)
+
 ![PS2《梦幻之星宇宙：伊尔米纳斯的野心》汉化版启动标题画面](assets/psua-title-screen.png)
 
 *汉化版启动标题画面截图。画面保留游戏原始标志与 SEGA 版权标记。*
@@ -40,3 +42,8 @@
 | `work/`、`outputs/`、`backup/`、`emulator/`、`fonts/`、`tools/` | 本地工作数据、原始/输出资源、存档、模拟器、字体或第三方工具（不发布） |
 | `LICENSES/` | 对应第三方来源文件适用的许可文本 |
 | `requirements-optional.txt` | 本地实测的可选 Python 依赖版本 |
+
+## 许可
+
+- 本仓库原创工具源码与技术文档采用 [MITNC-1.1（MIT + No Capture License）](LICENSE)（源自 [the-shop/mitnc](https://github.com/the-shop/mitnc)）。
+- `LICENSES/` 中的第三方许可文本、第三方参考项目及原游戏版权各自沿用其原有许可与权利声明，不受本仓库 `LICENSE` 重新授权。
