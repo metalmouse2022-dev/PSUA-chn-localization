@@ -3,12 +3,19 @@
 [简体中文](README.md) | **English**
 
 [![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](LICENSE)
+[![Platform: PS2 JP](https://img.shields.io/badge/Platform-PS2%20(SLPM__666.63)-8B5CF6.svg)](#)
+[![Scripts: Python](https://img.shields.io/badge/Scripts-Audited%20Python-38BDF8.svg)](#)
+[![Game Assets: None](https://img.shields.io/badge/Game%20Assets-Zero%20Included-0F766E.svg)](#)
 
 ![PS2 Phantasy Star Universe: Ambition of the Illuminus localized title screen](assets/psua-title-screen.png)
 
 *Screenshot of the localized startup title screen. Original game logo and SEGA copyright notices are preserved.*
 
 This repository organizes format analyses, workflows, and provenance-verified standalone tooling from the Japanese PS2 *Phantasy Star Universe: Ambition of the Illuminus* (`SLPM_666.63`) Chinese localization project. It documents local reproduction steps without distributing any files needed to run the game.
+
+## Architecture & Technical Overview
+
+![PSUA-chn-localization architecture and technical overview](docs/architecture-overview.en.svg)
 
 ## Release Scope
 

@@ -3,12 +3,19 @@
 **简体中文** | [English](README.en.md)
 
 [![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](LICENSE)
+[![Platform: PS2 JP](https://img.shields.io/badge/Platform-PS2%20(SLPM__666.63)-8B5CF6.svg)](#)
+[![Scripts: Python](https://img.shields.io/badge/Scripts-Audited%20Python-38BDF8.svg)](#)
+[![Game Assets: None](https://img.shields.io/badge/Game%20Assets-Zero%20Included-0F766E.svg)](#)
 
 ![PS2《梦幻之星宇宙：伊尔米纳斯的野心》汉化版启动标题画面](assets/psua-title-screen.png)
 
 *汉化版启动标题画面截图。画面保留游戏原始标志与 SEGA 版权标记。*
 
 本仓库整理 PS2 日版《梦幻之星宇宙：伊尔米纳斯的野心》（*Phantasy Star Universe: Ambition of the Illuminus*，游戏编号 `SLPM_666.63`）汉化工程的格式分析、工作流程和可确认来源的独立工具源码。文档说明如何在本地复现，不包含可启动游戏所需的游戏文件。
+
+## 架构与技术总览
+
+![PSUA-chn-localization 架构与技术总览](docs/architecture-overview.svg)
 
 ## 发布范围
 
